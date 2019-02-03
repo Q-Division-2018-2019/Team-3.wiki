@@ -1,7 +1,7 @@
 # Designers
 1. Sujata N N
 2. Priyanka L P
-3. Vigneshwar H
+3. Vigneshwar B H
 4. Srujan T L
 
 ## Clients
