@@ -1,25 +1,25 @@
 # 1.1 Identify clients objectives
-Step 1: Prepare a list of design objectives
+### Step 1: Prepare a list of design objectives
 
 |SI.NO|Objectives|
 |-----|----------|
 |1|Portable|
 |2|Automatic|
 |3|Fast_farming|
-|4|space_between_two_seeds|
+ |4|space_between_two_seeds|
 |5|Storage_capacity|
 
-1.2 Prioritize the identified design objectives
-Priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
+## 1.2 Prioritize the identified design objectives
+### Priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
 
-|Objectives|Portable|Automatic|Fast_farming|Storage_capacity|Score|        
-|----------|--------|---------|------------|----------------|-----|
+ |Objectives|Portable|Automatic|Fast_farming|Storage_capacity|Score|        
+ |----------|--------|---------|------------|----------------|-----|
 |Portable|****|1|1|1|3|
-|Automatic|0|****|1|1|2|
-|Fast_farming|0|0|****|1|1|
+ |Automatic|0|****|1|1|2|
+ |Fast_farming|0|0|****|1|1|
 |Storage_capacity|0|0|0|****|0|
 
-Rank the objectives in order of decreasing value of importance and the list is
+### Rank the objectives in order of decreasing value of importance and the list is
 
 |Order|Objectives|
 |-----|----------|
@@ -28,13 +28,13 @@ Rank the objectives in order of decreasing value of importance and the list is
 |3|Fast_farming|
 |4|Storage_capacity|
 
-Based on the information gathered through interaction with clients,initial survey and completing phase 1.1 the problem definition is formulated as follows.
+### Based on the information gathered through interaction with clients,initial survey and completing phase 1.1 the problem definition is formulated as follows.
  
-Problem definition version 1.1
+### Problem definition version 1.1
 
-Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.
+### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.
 
-1.3 Identify Constraints 
+### 1.3 Identify Constraints 
 
 |SI.NO|Constraints|
 |-----|-----------|
@@ -43,11 +43,11 @@ Design a seed sowing bot which is easily portable.The functions should be carrie
 |3|Dimensions l b h|
 |4|2-3 seeds per sowing|
 
-Problem definition version 1.2
+### Problem definition version 1.2
 
-Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 5-10 kg.It should have specific dimensions.It should sow 2-3 seeds per sowing.
+### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 5-10 kg.It should have specific dimensions.It should sow 2-3 seeds per sowing.
 
-1.3 Establish functions
+### 1.3 Establish functions
 
 |SI.NO|Functions|
 |-----|---------|
@@ -56,8 +56,8 @@ Design a seed sowing bot which is easily portable.The functions should be carrie
 |3|Storing|
 |4|Turning|
 
-Problem definition version 1.3
+### Problem definition version 1.3
 
-Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 5-10 kg.It should have specific dimensions.It should sow 2-3 seeds per sowing.It should be able to sow the seed and cover them once done with sowing.The bot should be able to take turns and also store the seeds.
+### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 5-10 kg.It should have specific dimensions.It should sow 2-3 seeds per sowing.It should be able to sow the seed and cover them once done with sowing.The bot should be able to take turns and also store the seeds.
 
 
