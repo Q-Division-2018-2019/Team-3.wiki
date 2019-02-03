@@ -18,7 +18,7 @@
 |Sl.No| QUESTIONS SUCH  AS|THIS QUESTION HELPS THE DESIGNER TO | ANSWER TO THE QUESTION|
 |-----|-------------------|------------------------------------|-----------------------|
 | 1.|What is the seed size that is to be used?| Establish client's objectives   |User choice|
-|2.|How will be  the seed sowing machine is used?|Establish client's objectives|Depends on user|
+|2.|How will be  the seed sowing machine used?|Establish client's objectives|Depends on user|
 |3.|Which type of seed sowing machine do you need?|Establish client's objectives|User choice|
 |4.|How much deep should the seed go?|Establish client's objectives|5 cm|
 |5.|What about machine portability?|Establish client's objectives|Easily portable|
