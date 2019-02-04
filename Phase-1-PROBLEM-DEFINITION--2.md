@@ -18,7 +18,7 @@
 |Sl.No| QUESTIONS SUCH  AS|THIS QUESTION HELPS THE DESIGNER TO | ANSWER TO THE QUESTION|
 |-----|-------------------|------------------------------------|-----------------------|
 | 1.|What is the seed that is to be used?| Establish client's objectives   |Ground nut|
-|2.|How many labourers will be available to handle the seed sowing machine used?|Establish client's objectives|Atmost one|
+|2.|How many labourers will be available to handle the seed sowing machine?|Establish client's objectives|Atmost one|
 |3.|how many rows should it sow?|Establish client's objectives|atleast 3 once|
 |4.|How much deep should the seed go?|Establish client's objectives|3 cm|
 |5.|What about machine portability?|Establish client's objectives|Easily portable|
