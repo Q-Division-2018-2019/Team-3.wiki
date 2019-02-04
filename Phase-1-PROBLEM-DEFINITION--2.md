@@ -1,7 +1,7 @@
 # Designers
 1. Sujata N N
 2. Priyanka L P
-3. Vigneshwar B H
+3. Vighneshwar B H
 4. Srujan T L
 
 ## Clients
@@ -17,7 +17,7 @@
 
 |Sl.No| QUESTIONS SUCH  AS|THIS QUESTION HELPS THE DESIGNER TO | ANSWER TO THE QUESTION|
 |-----|-------------------|------------------------------------|-----------------------|
-| 1.|What is the seed size that is to be used?| Establish client's objectives   |User choice|
+| 1.|What is the seed size that is to be used?| Establish client's objectives   |Ground nut|
 |2.|How will be  the seed sowing machine used?|Establish client's objectives|Depends on user|
 |3.|Which type of seed sowing machine do you need?|Establish client's objectives|User choice|
 |4.|How much deep should the seed go?|Establish client's objectives|5 cm|
