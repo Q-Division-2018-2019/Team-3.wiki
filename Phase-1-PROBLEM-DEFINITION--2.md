@@ -17,13 +17,13 @@
 
 |Sl.No| QUESTIONS SUCH  AS|THIS QUESTION HELPS THE DESIGNER TO | ANSWER TO THE QUESTION|
 |-----|-------------------|------------------------------------|-----------------------|
-| 1.|What is the seed size that is to be used?| Establish client's objectives   |Ground nut|
-|2.|How will be  the seed sowing machine used?|Establish client's objectives|Depends on user|
-|3.|Which type of seed sowing machine do you need?|Establish client's objectives|User choice|
-|4.|How much deep should the seed go?|Establish client's objectives|5 cm|
+| 1.|What is the seed that is to be used?| Establish client's objectives   |Ground nut|
+|2.|How many labourers will be available to handle the seed sowing machine used?|Establish client's objectives|Atmost one|
+|3.|how many rows should it sow?|Establish client's objectives|atleast 3 once|
+|4.|How much deep should the seed go?|Establish client's objectives|3 cm|
 |5.|What about machine portability?|Establish client's objectives|Easily portable|
 |6.|Is there any pre-treatment of seeds and soil before sowing?|Establish client's objectives|Yes|
-|7.|What is the shape of the seed bowl do you need to store seeds?|Establish client's objectives|Cuboid with hole at the center|
+|7.|What is the shape of the seed bowl do you need to store seeds?|Establish client's objectives|Cuboid with holes at the centre|
 |8.|Which are the sowing types and patterns?|Establish client's objectives|Flat,ridge and wide bed sowing with patterns such as regular rows,symmetrical grid pattern and rows that are intended at the even rows|
 |9.|What about machine compactibility?|Establish client's objectives|As convinient to the user ie. wide enough|
 |10.|What is the distance between 2 seeds?|Identify constraints|20 cm|
