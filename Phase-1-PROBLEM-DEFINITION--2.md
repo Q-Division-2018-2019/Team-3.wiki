@@ -29,9 +29,9 @@
 |10.|What is the distance between 2 seeds?|Identify constraints|15 cm|
 |11.|What is the maximum cost of the machine?|Identify constraints|3,500 to 4,000|
 |12.|How much should be the weight of the machine?|Identify constraints|4 kg|
-|13.|What is the time gap between 2 successive  seeds pouring/sowing?|Identify constraints|02 seconds|
+|13.|What is the time gap between 2 successive  seeds pouring/sowing?|Identify constraints|03 seconds|
 |14.|How much time  does the machine take to sow seeds for an acre?|Establish constraints|atmost 2 hours|
-|15.|How will the machine take turns?|Establish constraints|u turns when obstacle user wants|
+|15.|How will the machine take turns?|Establish constraints|u turns when user wants|
 |16.|how much seeds should it store?|Establish constraints|2 to 2.5 kg|
 
 
