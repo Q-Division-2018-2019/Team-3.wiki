@@ -25,14 +25,14 @@
 |6.|Is there any pre-treatment of seeds and soil before sowing?|Establish client's objectives|Yes|
 |7.|What is the shape of the seed bowl do you need to store seeds?|Establish client's objectives|Cuboid with holes at the centre|
 |8.|Which are the sowing types and patterns?|Establish client's objectives|Flat,ridge and wide bed sowing with patterns such as regular rows,symmetrical grid pattern and rows that are intended at the even rows|
-|9.|What about machine compactibility?|Establish client's objectives|As convinient to the user ie. wide enough|
-|10.|What is the distance between 2 seeds?|Identify constraints|20 cm|
+|9.|What about machine dimensions?|Establish client's objectives|about 2 *2 *2(fts)|
+|10.|What is the distance between 2 seeds?|Identify constraints|15 cm|
 |11.|What is the maximum cost of the machine?|Identify constraints|3,500 to 4,000|
 |12.|How much should be the weight of the machine?|Identify constraints|4 kg|
-|13.|What is the time gap between 2 successive  seeds pouring/sowing?|Identify constraints|10 to 20 seconds|
-|14.|How  does the machine sows seeds?|Establish constraints|Fast as possible|
-|15.|How will the machine take turns?|Establish constraints|At a right angle|
-|16.|What about number of storing of seeds?|Establish constraints|1 to 1.5 kg|
+|13.|What is the time gap between 2 successive  seeds pouring/sowing?|Identify constraints|02 seconds|
+|14.|How much time  does the machine take to sow seeds for an acre?|Establish constraints|atmost 2 hours|
+|15.|How will the machine take turns?|Establish constraints|u turns when obstacle user wants|
+|16.|how much seeds should it store?|Establish constraints|2 to 2.5 kg|
 
 
 
