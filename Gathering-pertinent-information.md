@@ -2,6 +2,7 @@
 # SEED SOWING BOT
 ### Sowing
 Sowing is the process of planting. An area or object that has had seeds planted in it will be described as being sowed.
+
  ###  PLANTS WHICH ARE USUALLY SOWN
 Among the major ﬁeld crops, oats, wheat, and rye are sown, grasses and legumes are seeded and maize and soybeans are planted. In sowing , wider rows (generally 75  cm (30  in) or more) are used. Various mechanisms have been devised to count out individual seeds at exact intervals.
 ### DEPTH OF SOWING
