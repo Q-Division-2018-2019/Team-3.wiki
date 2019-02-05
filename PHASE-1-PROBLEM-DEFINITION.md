@@ -45,7 +45,7 @@
 
 ### Problem definition version 1.2
 
-### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 4 kg.It should have specific dimensions of 2 *2 *2(fts).It should sow 2-3 seeds per sowing.
+### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 4 -5 kg.It should have specific dimensions of 2 *2 *2(fts).It should sow 2-3 seeds per sowing.
 
 ### 1.3 Establish functions
 
