@@ -80,7 +80,7 @@
  
 ### Problem definition version 1.1
 
-### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.
+### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.It should have the maximum storage capacity.
 
 ### 1.3 Identify Constraints 
 
