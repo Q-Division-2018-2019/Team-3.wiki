@@ -26,13 +26,13 @@
 |7.|What is the shape of the seed bowl do you need to store seeds?|Establish client's objectives|Cuboid with holes at the centre|
 |8.|Which are the sowing types and patterns?|Establish client's objectives|Flat,ridge and wide bed sowing with patterns such as regular rows,symmetrical grid pattern and rows that are intended at the even rows|
 |9.|What about machine dimensions?|Establish client's objectives|about 2 *2 *2(fts)|
-|10.|What is the distance between 2 seeds?|Identify constraints|15 cm|
+|10.|What is the distance between 2 seeds?|Identify constraints|3 inch|
 |11.|What is the maximum cost of the machine?|Identify constraints|3,500 to 4,000|
 |12.|How much should be the weight of the machine?|Identify constraints|4 kg|
 |13.|What is the time gap between 2 successive  seeds pouring/sowing?|Identify constraints|03 seconds|
 |14.|How much time  does the machine take to sow seeds for an acre?|Establish constraints|atmost 2 hours|
 |15.|How will the machine take turns?|Establish constraints|u turns when user wants|
-|16.|how much seeds should it store?|Establish constraints|2 to 2.5 kg|
+|16.|how much seeds should it store?|Establish constraints|1-1.2 kg|
 
 
 
@@ -53,18 +53,18 @@
 |-----|----------|
 |1|Portable|
 |2|Automatic|
-|3|Fast_farming|
+|3|Fast_sowing|
  |4|space_between_two_seeds|
 |5|Storage_capacity|
 
 ## 1.2 Prioritize the identified design objectives
 ### Priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
 
- |Objectives|Portable|Automatic|Fast_farming|Storage_capacity|Score|        
+ |Objectives|Portable|Automatic|Fast_sowing|Storage_capacity|Score|        
  |----------|--------|---------|------------|----------------|-----|
 |Portable|****|1|1|1|3|
  |Automatic|0|****|1|1|2|
- |Fast_farming|0|0|****|1|1|
+ |Fast_sowing|0|0|****|1|1|
 |Storage_capacity|0|0|0|****|0|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
@@ -73,7 +73,7 @@
 |-----|----------|
 |1|Portable|
 |2|automatic|
-|3|Fast_farming|
+|3|Fast_sowing|
 |4|Storage_capacity|
 
 ### Based on the information gathered through interaction with clients,initial survey and completing phase 1.1 the problem definition is formulated as follows.
@@ -93,7 +93,7 @@
 
 ### Problem definition version 1.2
 
-### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast farming.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 4 -5 kg.It should have specific dimensions of 2 *2 *2(fts).It should sow 2-3 seeds per sowing.
+### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast sowing.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 4 -5 kg.It should have specific dimensions of 2 *2 *2(fts).It should sow 2-3 seeds per sowing.
 
 ### 1.3 Establish functions
 
@@ -106,7 +106,7 @@
 
 ### Problem definition version 1.3
 
-### Design a seed sowing bot particularly groundnut sowing bot, which is easily portable.The groundnuts are sown in black soil.The functions should be carried out automatically during seed sowing.It should be fast farming.It should have the capacity to store 2 to 2.5 kg of seeds.The machine should have the dimensions of 2* 2* 2 feet.
+### Design a seed sowing bot particularly groundnut sowing bot, which is easily portable.The groundnuts are sown in black soil.The functions should be carried out automatically during seed sowing.It should be fast sowing.It should have the capacity to store 1 to 1.2 kg of seeds.The machine should have the dimensions of 2* 2* 2 feet.
 ### The bot should be able to leave the ridge row distances from the range 15 to 20 cms. The shape of the seed bowl must be in cuboid shape having atleast 2 to 3 holes. The time gap between sowing successive seeds must be 3 to 4 seconds.The bot should be useful in sowing atleast 2 to 3 types of different seeds having different depth ranging from 2 cm to 7 cms. The cost of the bot should be less than or equal to Rs.4000/-,and weight of the bot should be approximately 4 kg.
 ### It should be able to sow the seed and cover them once done with sowing.The bot should be able to take turns.Watering is done after sowing by drip irrigation.
 
