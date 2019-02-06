@@ -106,8 +106,8 @@
 
 ### Problem definition version 1.3
 
-### Design a seed sowing bot particularly groundnut sowing bot, which is easily portable.The groundnuts are sown in black soil.The functions should be carried out automatically during seed sowing.It should be fast sowing.It should have the capacity to store 1 to 1.2 kg of seeds.The machine should have the dimensions of 2* 2* 2 feet.
-### The bot should be able to leave the ridge row distances in the range 10-12 inches. The shape of the seed bowl must be in cuboid shape having atleast 2 to 3 holes. The time gap between sowing successive seeds must be 3 to 4 seconds.The bot should be useful in sowing atleast 2 to 3 types of different seeds having different depth ranging from 1-1.4 inches. The cost of the bot should be less than or equal to Rs.4000/-,and weight of the bot should be approximately 4 kg.
+### Design a seed sowing bot particularly groundnut sowing bot, which is easily portable.The groundnuts are sown in black soil.The functions should be carried out automatically during seed sowing.It should be fast sowing.It should have the capacity to store 1 to 1.2 kg of seeds.The machine should have the dimensions of 2 *2 *2(feet).
+### The bot should be able to leave the ridge row distances in the range 10-12 inches. The shape of the seed bowl must be in cuboid shape having atleast 2 to 3 holes. The time gap between sowing successive seeds must be 3 to 4 seconds.The bot should be useful in sowing atleast 2 to 3 types of different seeds having different depth ranging from 1-3.5 inches. The cost of the bot should be less than or equal to Rs.4000/-,and weight of the bot should be approximately 4 kg.
 ### It should be able to sow the seed and cover them once done with sowing.The bot should be able to take turns.Watering is done after sowing by drip irrigation.
 
 
