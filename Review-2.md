@@ -13,7 +13,9 @@
 |1|Seeds|Sowing|
 |2|Battery Power|Digging|
 |3|Data|Covering|
-|
+
+  ## BLACK BOX MODEL
+                                        
 
                          
 
