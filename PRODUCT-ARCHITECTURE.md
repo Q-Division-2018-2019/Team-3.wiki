@@ -9,6 +9,15 @@
 
 |SI NO|SUB SYSTEM NAME|
 |-----|---------------|
-|1|Power Off/On|
-|2|Sowing|
-|3|Locomotion| 
+|1|Power OFF/ON System|
+|2|Sowing Unit|
+|3|Locomotory unit| 
+
+                    ### Sub System 1
+
+|           |            |Sowing Unit|Locomotory unit|
+|-----------|------------|-----------|---------------|
+|Power OFF/ON System|Material|        |              |
+|           |Energy|              |               |
+|           |Data|           |                 |
+|           |Spatial|        |        |        |    
