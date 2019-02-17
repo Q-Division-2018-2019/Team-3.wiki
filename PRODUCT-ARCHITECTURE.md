@@ -31,6 +31,16 @@
 |           |Energy|              |          |
 |           |Spatial|        |        |        
 
+### Sub System 3:
+
+|          |            |Power Supply Unit|Sowing Unit|
+|----------|------------|-----------------|---------------|
+|Locomotory Unit|Material|         |           |
+|           |Data|           |             |              
+|           |Energy|              |          |
+|           |Spatial|        |        |        
+
+
 
 
     
