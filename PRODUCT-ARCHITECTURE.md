@@ -5,3 +5,10 @@
 ## Glass Box Representation
 ![screenshot 14](https://user-images.githubusercontent.com/46929134/52911417-8ef8dc00-32c9-11e9-8300-ad839676639a.png)
 
+### Identified Subsystem List:
+
+|SI NO|SUB SYSTEM NAME|
+|-----|---------------|
+|1|Power Off/On|
+|2|Sowing|
+|3|Locomotion| 
