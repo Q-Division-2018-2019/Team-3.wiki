@@ -1,2 +1,0 @@
-# Seed sowing bot
-## Introduction
