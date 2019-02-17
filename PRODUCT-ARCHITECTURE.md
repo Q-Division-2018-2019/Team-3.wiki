@@ -20,7 +20,10 @@
 |Power Supply Unit|Material|  1       | 1          |
 |           |Data|   0        |   0          |              
 |           |Energy|  0            |  0        |
-|           |Spatial| 1       |  0      |        
+|           |Spatial| 1       |  0      | 
+
+### Explanation:
+*       
 
 ### Sub System 2:Sowing Unit
 
