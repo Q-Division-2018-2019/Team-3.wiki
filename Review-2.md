@@ -18,6 +18,23 @@
      
    ![screenshot 18](https://user-images.githubusercontent.com/46929134/52908482-a5d50980-329c-11e9-8988-9271cc0862f1.png)
                                       
+### Task 2.3:List the functions of the system .
+
+|SI NO|Functions|
+|-----|---------|
+|1|Power Off And On|
+|2|Sowing|
+|3|Locomotion|
+
+## Draw The Functional Tree
+
+
+
+
+
+
+
+
 
                          
 
