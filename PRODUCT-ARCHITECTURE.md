@@ -22,9 +22,8 @@
 |           |Energy|  0            |  0        |
 |           |Spatial| 1       |  0      | 
 
-### Explanation:
-*       
-
+### Explanation:  
+       
 ### Sub System 2:Sowing Unit
 
 |          |            |Power Supply Unit|Locomotary Unit|
@@ -32,7 +31,9 @@
 |Sowing Unit|Material| 0       |  0         |
 |           |Data|  0         |  0           |              
 |           |Energy|0              | 0         |
-|           |Spatial| 0       |0        |        
+|           |Spatial| 0       |0        |    
+
+### Explanation:    
 
 ### Sub System 3:Locomotory Unit
 
@@ -41,7 +42,9 @@
 |Locomotory Unit|Material| 0        |   0        |
 |           |Data|   0      |        0     |              
 |           |Energy| 0             |  0        |
-|           |Spatial|   1     |   0     |        
+|           |Spatial|   1     |   0     |  
+
+### Explanation:      
 
 
 
