@@ -36,7 +36,7 @@
 
 ### Task 2.4:Complete the morphological chart by exploring the othe alternative means of acheiving the functions.
 
-|Functions|Mean 1|
+   
 
 
 
