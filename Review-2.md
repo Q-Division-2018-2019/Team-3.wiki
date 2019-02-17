@@ -34,6 +34,10 @@
 
    ![screenshot 14](https://user-images.githubusercontent.com/46929134/52908591-e9c90e00-329e-11e9-87d5-cd0372b9ab86.png)
 
+### Task 2.4:Complete the morphological chart by exploring the othe alternative means of acheiving the functions.
+
+|Functions|Mean 1|
+
 
 
 
