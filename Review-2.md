@@ -15,7 +15,9 @@
 |3|Data|Covering|
 
   ## BLACK BOX MODEL
-                                        
+     
+   ![screenshot 18](https://user-images.githubusercontent.com/46929134/52908482-a5d50980-329c-11e9-8988-9271cc0862f1.png)
+                                      
 
                          
 
