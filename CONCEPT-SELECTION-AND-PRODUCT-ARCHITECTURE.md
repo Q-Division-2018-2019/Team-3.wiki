@@ -2,6 +2,8 @@
 
 ## Design Idea 1
 
+  ![whatsapp image 2019-02-15 at 11 25 54 am 3](https://user-images.githubusercontent.com/46929134/52908938-5e9f4680-32a5-11e9-8cc0-8a9a85bcc324.jpeg)
+
 
 ## Design Idea 2
 
