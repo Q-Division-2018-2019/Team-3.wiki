@@ -9,15 +9,28 @@
 
 |SI NO|SUB SYSTEM NAME|
 |-----|---------------|
-|1|Power OFF/ON System|
+|1|Power Supply Unit|
 |2|Sowing Unit|
 |3|Locomotory unit| 
 
-                    ### Sub System 1
+### Sub System 1:
 
 |           |            |Sowing Unit|Locomotory unit|
 |-----------|------------|-----------|---------------|
-|Power OFF/ON System|Material|        |              |
-|           |Energy|              |               |
-|           |Data|           |                 |
-|           |Spatial|        |        |        |    
+|Power Supply Unit|Material|         |           |
+|           |Data|           |             |              
+|           |Energy|              |          |
+|           |Spatial|        |        |        
+
+### Sub System 2:
+
+|          |            |Power Supply Unit|Locomotary Unit|
+|----------|------------|-----------------|---------------|
+|Sowing Unit|Material|         |           |
+|           |Data|           |             |              
+|           |Energy|              |          |
+|           |Spatial|        |        |        
+
+
+
+    
