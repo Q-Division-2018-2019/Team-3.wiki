@@ -37,6 +37,7 @@
 ### Task 2.4:Complete the morphological chart by exploring the othe alternative means of acheiving the functions.
 
    ![whatsapp image 2019-02-17 at 10 39 25 am 1](https://user-images.githubusercontent.com/46929134/52908712-2ac22200-32a1-11e9-9a5b-7b3e8eb85a44.jpeg)
+![whatsapp image 2019-02-17 at 10 39 25 am](https://user-images.githubusercontent.com/46929134/52908725-6361fb80-32a1-11e9-9483-9f4e5989caa3.jpeg)
 
 
 
