@@ -13,32 +13,32 @@
 |2|Sowing Unit|
 |3|Locomotory unit| 
 
-### Sub System 1:
+### Sub System 1:Power Supply Unit
 
 |           |            |Sowing Unit|Locomotory unit|
 |-----------|------------|-----------|---------------|
-|Power Supply Unit|Material|         |           |
-|           |Data|           |             |              
-|           |Energy|              |          |
-|           |Spatial|        |        |        
+|Power Supply Unit|Material|  1       | 1          |
+|           |Data|   0        |   0          |              
+|           |Energy|  0            |  0        |
+|           |Spatial| 1       |  0      |        
 
-### Sub System 2:
+### Sub System 2:Sowing Unit
 
 |          |            |Power Supply Unit|Locomotary Unit|
 |----------|------------|-----------------|---------------|
-|Sowing Unit|Material|         |           |
-|           |Data|           |             |              
-|           |Energy|              |          |
-|           |Spatial|        |        |        
+|Sowing Unit|Material| 0       |  0         |
+|           |Data|  0         |  0           |              
+|           |Energy|0              | 0         |
+|           |Spatial| 0       |0        |        
 
-### Sub System 3:
+### Sub System 3:Locomotory Unit
 
 |          |            |Power Supply Unit|Sowing Unit|
 |----------|------------|-----------------|---------------|
-|Locomotory Unit|Material|         |           |
-|           |Data|           |             |              
-|           |Energy|              |          |
-|           |Spatial|        |        |        
+|Locomotory Unit|Material| 0        |   0        |
+|           |Data|   0      |        0     |              
+|           |Energy| 0             |  0        |
+|           |Spatial|   1     |   0     |        
 
 
 
