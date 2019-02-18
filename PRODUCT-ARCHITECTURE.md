@@ -17,12 +17,12 @@
 
 |           |            |Sowing Unit|Locomotory unit|
 |-----------|------------|-----------|---------------|
-|Power Supply Unit|Material|  1       | 1          |
+|Power Supply Unit|Material|  0       | 1          |
 |           |Data|   0        |   0          |              
 |           |Energy|  0            |  0        |
 |           |Spatial| 1       |  0      | 
 
-### Explanation:From Power Supply Unit to sowing and locomotory unit  there is transfer of material ,i.e.,seeds.there is no transfer of data,energy power supply unit to sowing unit and locomotory unit.There is an spatial interaction between power supply and sowing unit.  
+### Explanation:From Power Supply Unit to  locomotory unit  there is transfer of material but transfer of material is not seen in sowing,i.e.,seeds.there is no transfer of data,energy power supply unit to sowing unit and locomotory unit.There is an spatial interaction between power supply and sowing unit.  
        
 ### Sub System 2:Sowing Unit
 
@@ -30,10 +30,10 @@
 |----------|------------|-----------------|---------------|
 |Sowing Unit|Material| 0       |  0         |
 |           |Data|  1         |  1          |              
-|           |Energy|1              | 1         |
-|           |Spatial| 0       |1       |    
+|           |Energy|0           | 1         |
+|           |Spatial| 0       |1|    
 
-### Explanation: There is no data,material ,energy interaction   
+### Explanation: There is no material interaction between sowing to power supply and locomotory unit.Here the data and energy  will flow from sowing to locomotory and power supply unit.   There is no spectial interaction between sowing and power supply unit.
 
 ### Sub System 3:Locomotory Unit
 
@@ -42,9 +42,9 @@
 |Locomotory Unit|Material| 0        |   0        |
 |           |Data|   0      |        0     |              
 |           |Energy| 0             |  0        |
-|           |Spatial|   1     |   0     |  
+|           |Spatial|   0     |   0     |  
 
-### Explanation:      
+### Explanation:      There is no exchange of materials,data,energy and spatial between any units.
 
 
 
