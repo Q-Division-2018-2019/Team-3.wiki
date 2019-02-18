@@ -10,6 +10,8 @@
 
 * **sowing**-seed drill.
 
+* **Digging**-Metal claw
+
 
 ## Design Idea 2
 
