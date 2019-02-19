@@ -37,7 +37,7 @@
 |           |Energy|0          | 1         |
 |           |Spatial| 1       |1|    
 
-### Explanation: There is no material interaction between sowing to power supply and locomotory unit.Here the data and energy  will flow from sowing to locomotory and power supply unit.   There is no spectial interaction between sowing and power supply unit.
+### Explanation: There is no material interaction between sowing to power supply and locomotory unit.Here the data and energy  will flow from sowing to locomotory and power supply unit.   There is no spectial interaction between sowing unit with power supply and locomotory unit.
 
 ### Sub System 3:Locomotory Unit
 
