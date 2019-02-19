@@ -34,8 +34,8 @@
 |----------|------------|-----------------|---------------|
 |Sowing Unit|Material| 0       |  0         |
 |           |Data|  1         |  1          |              
-|           |Energy|0           | 1         |
-|           |Spatial| 0       |1|    
+|           |Energy|0          | 1         |
+|           |Spatial| 1       |1|    
 
 ### Explanation: There is no material interaction between sowing to power supply and locomotory unit.Here the data and energy  will flow from sowing to locomotory and power supply unit.   There is no spectial interaction between sowing and power supply unit.
 
@@ -46,11 +46,7 @@
 |Locomotory Unit|Material| 0        |   0        |
 |           |Data|   0      |        0     |              
 |           |Energy| 0             |  0        |
-|           |Spatial|   0     |   0     |  
+|           |Spatial|   1     |   0     |  
 
-### Explanation:      There is no exchange of materials,data,energy and spatial between any units.
-
-
-
-
+### Explanation:There is a spatial interaction between locomotory and power supply unit.
     
