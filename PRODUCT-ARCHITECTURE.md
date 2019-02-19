@@ -6,7 +6,8 @@
 ![screenshot 14](https://user-images.githubusercontent.com/46929134/52911417-8ef8dc00-32c9-11e9-8300-ad839676639a.png)
 
 ## Component hierarchy
-   ![screenshot 21](https://user-images.githubusercontent.com/46929134/52981805-151b3c80-3408-11e9-9d7f-8e184b6c1911.png)
+
+   ![screenshot 22](https://user-images.githubusercontent.com/46929134/52981928-d934a700-3408-11e9-8033-556d479f24f5.png)
 
 ### Identified Subsystem List:
 
