@@ -3,6 +3,7 @@
 ![screenshot 20](https://user-images.githubusercontent.com/46929134/52911369-fb271000-32c8-11e9-90c1-ed320dda92dd.png)
 
 ## Glass Box Representation
+ ![screenshot 23](https://user-images.githubusercontent.com/46929134/53743448-d930ae80-3ec0-11e9-9ec6-60e634f97c83.png)
 
 
 ## Component hierarchy
