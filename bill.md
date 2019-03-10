@@ -10,4 +10,5 @@
 |6|Covering Unit|Arylic sheet|5 inch length|1|Laser cutting|
 |7|Wheels|plastic wheels|7 cm diameter|4||
 |8|Battery|-||1|-|
+|9|Microcontroller|Arduino mega|AT2560|1-|
 
