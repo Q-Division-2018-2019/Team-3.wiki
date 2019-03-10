@@ -8,7 +8,7 @@
 |4|Chassi|Acrylic sheet|(15x8x1)inch|1|Laser cutting|
 |5|Funnel|plastic or metal|2 inch diameter|2|Cutting and Bending|
 |6|Covering Unit|Acrylic sheet|5 inch length|1|Laser cutting|
-|7|Wheels|plastic wheels|3 inch diameter|4||
+|7|Wheels|metal wheels|3 inch diameter|4||
 |8|Battery|-||1|-|
 |9|Microcontroller|Arduino mega|AT2560|1|-|
 
