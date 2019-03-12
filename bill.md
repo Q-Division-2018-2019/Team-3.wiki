@@ -11,6 +11,8 @@
 |7|Wheels|metal wheels|3 inch diameter|4||
 |8|Battery|-||1|-|
 |9|Microcontroller|Arduino mega|AT2560|1|-|
+## Circuit diagram
+![PhotoEditor_20190312_225819487](https://user-images.githubusercontent.com/46925020/54224230-1c24fe80-451f-11e9-8102-1647061ad7ab.jpg)
 
 ## Flowchart
 ![](https://user-images.githubusercontent.com/46925020/54086483-dd047b00-436f-11e9-927f-5d7a900292c7.png)
