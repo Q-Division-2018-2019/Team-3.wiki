@@ -25,7 +25,7 @@
 |Power Supply Unit|Material|  0       | 1          |
 |           |Data|   0        |   0          |              
 |           |Energy|  0            |  0        |
-|           |Spatial| 1       |  0      | 
+|           |Spatial| 1       |  1      | 
 
 ### Explanation:From Power Supply Unit to  locomotory unit  there is transfer of material but transfer of material is not seen in sowing,i.e.,seeds.there is no transfer of data,energy power supply unit to sowing unit and locomotory unit.There is an spatial interaction between power supply and sowing unit.  
        
@@ -47,7 +47,7 @@
 |Locomotory Unit|Material| 0        |   0        |
 |           |Data|   0      |        0     |              
 |           |Energy| 0             |  0        |
-|           |Spatial|   1     |   0     |  
+|           |Spatial|   1     |   1     |  
 
 ### Explanation:There is a spatial interaction between locomotory and power supply unit.
     
