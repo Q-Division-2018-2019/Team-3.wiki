@@ -61,5 +61,5 @@ There is a spatial intaraction between all the subsystems.
 |           |Energy| 0             |  0        |0|
 |           |Spatial|   1     |   1     |1|  
 
- Explanation: There is a spatial intaraction between all the subsystems. 
+ ### Explanation: There is a spatial intaraction between all the subsystems. 
 
