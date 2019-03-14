@@ -51,5 +51,12 @@
 
 ### Sub System 4:Locomotory Unit
 
+|          |            |Power Supply Unit|Storing Unit|Sowing Unit|
+|----------|------------|-----------------|---------------|---------------|
+|Locomotory Unit|Material| 0        |   0        |
+|           |Data|   0      |        0     |              
+|           |Energy| 0             |  0        |
+|           |Spatial|   1     |   1     |  
+
 ### Explanation:There is a spatial interaction between locomotory and power supply unit.
     
