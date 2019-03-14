@@ -27,7 +27,7 @@
 |           |Energy|  1           |  1        |1|
 |           |Spatial| 1       |  1      |1| 
 
-### Explanation:From Power Supply Unit to  locomotory unit  there is transfer of material but transfer of material is not seen in sowing,i.e.,seeds.there is no transfer of data,energy power supply unit to sowing unit and locomotory unit.There is an spatial interaction between power supply and sowing unit.  
+### Explanation:There is a data,energy and spatial interaction between power supply unit with storing,sowing and locomotory units.  
        
 ### Sub System 2:Storing Unit
 
@@ -38,7 +38,7 @@
 |           |Energy|0          | 1         |1|
 |           |Spatial| 1       |1|1|    
 
-### Explanation: There is no material interaction between sowing to power supply and locomotory unit.Here the data and energy  will flow from sowing to locomotory and power supply unit.   There is a spatial interaction between sowing unit with power supply and locomotory unit.
+### Explanation: There is a material,data and interaction between storing unit with sowing and locomotory unit.there is an spatial interaction between all the subsystems.  
 
 ### Sub System 3:Sowing Unit
 
@@ -49,6 +49,9 @@
 |           |Energy| 0             |  0        |1|
 |           |Spatial|   1     |   1     |1|  
 
+### Explanation:there is a material,data and energy interaction between the subsystems sowing unit and locomotory unit.
+There is a spatial intaraction between all the subsystems. 
+
 ### Sub System 4:Locomotory Unit
 
 |          |            |Power Supply Unit|Storing Unit|Sowing Unit|
@@ -58,5 +61,5 @@
 |           |Energy| 0             |  0        |0|
 |           |Spatial|   1     |   1     |1|  
 
-### Explanation:There is a spatial interaction between locomotory and power supply unit.
-    
+ Explanation: There is a spatial intaraction between all the subsystems. 
+
