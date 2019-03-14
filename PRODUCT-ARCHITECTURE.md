@@ -1,15 +1,12 @@
 # Functional Structure
 
-![screenshot 20](https://user-images.githubusercontent.com/46929134/52911369-fb271000-32c8-11e9-90c1-ed320dda92dd.png)
 
 ## Glass Box Representation
- ![screenshot 23](https://user-images.githubusercontent.com/46929134/53743448-d930ae80-3ec0-11e9-9ec6-60e634f97c83.png)
 
 
-## Component hierarchy
+ ## Component hierarchy
 
-   ![screenshot 22](https://user-images.githubusercontent.com/46929134/52981928-d934a700-3408-11e9-8033-556d479f24f5.png)
-
+   
 ### Identified Subsystem List:
 
 |SI NO|SUB SYSTEM NAME|
