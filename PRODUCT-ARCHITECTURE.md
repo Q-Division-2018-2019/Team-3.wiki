@@ -1,6 +1,5 @@
 # Functional Structure
-  ![Screenshot (36)](https://user-images.githubusercontent.com/46929134/54406439-2ce09a80-4700-11e9-8576-8714300b02f9.png)
-
+  
 ## Glass Box Representation
  ![Screenshot (31)](https://user-images.githubusercontent.com/46929134/54380324-270f9880-46b1-11e9-86ce-e5ed1ce0ad37.png)
 
