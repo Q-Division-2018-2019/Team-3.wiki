@@ -24,7 +24,8 @@
 |-----|---------|
 |1|Power Off And On|
 |2|Sowing|
-|3|Locomotion|
+|3|Storing|
+|4|Locomotion|
 
 ## Draw The Functional Tree
   ![Screenshot (37)](https://user-images.githubusercontent.com/46929134/54406636-d6279080-4700-11e9-8516-841c87964a41.png)
