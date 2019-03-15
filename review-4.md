@@ -19,5 +19,6 @@
 |-----|---------|-------------------------------------------|----------|------------------|------------------------------|
 |1|Storing Unit|Acrylic Sheet|(6*6*6)inch|1|Laser Cutting|
 |2|Gears|Acrylic Sheet|1st gear has a diameter of 5 inch and 2nd gear has a diameter of 3 inch|2|Laser Cutting|
+|3|DC Motor|-|12V,60 rpm|2|-|
 
 
