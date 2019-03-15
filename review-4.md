@@ -13,6 +13,7 @@
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
 |-----|---------|-------------------------------------------|----------|------------------|------------------------------|
 |1|Battery| ||1||
+|2|Switch| | |1| |
 
 ### Storing Unit
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
