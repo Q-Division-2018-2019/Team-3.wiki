@@ -27,7 +27,6 @@
 |3|Locomotion|
 
 ## Draw The Functional Tree
-  ![Screenshot (34)](https://user-images.githubusercontent.com/46929134/54380145-cd0ed300-46b0-11e9-801e-88b86f15cc16.png)
 
 ## GLASS BOX DIAGRAM
   ![Screenshot (31)](https://user-images.githubusercontent.com/46929134/54380324-270f9880-46b1-11e9-86ce-e5ed1ce0ad37.png)
