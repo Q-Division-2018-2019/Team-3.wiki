@@ -26,4 +26,10 @@
 |-----|---------|-------------------------------------------|----------|------------------|------------------------------|
 |1|Funnel|Plastic or Metal|2 inch diameter|2|Cutting and Blending|
 
+## FLOW CHART
+### Locomotory Unit
+
+![Screenshot (38)](https://user-images.githubusercontent.com/46929134/54409983-83a1a080-470f-11e9-9288-c4939a7017c2.png)
+
+
 
