@@ -28,12 +28,14 @@
 |1|Funnel with digging unit|Metal|2 inch diameter|2|Cutting and Blending|
 
 ## FLOW CHART.
-### Locomotory Unit
-
-![Screenshot (38)](https://user-images.githubusercontent.com/46929134/54409983-83a1a080-470f-11e9-9288-c4939a7017c2.png)
-
 ## Circuit diagram
 ![PhotoEditor_20190312_225819487](https://user-images.githubusercontent.com/46925020/54224230-1c24fe80-451f-11e9-8102-1647061ad7ab.jpg)
 
 ## FLOW CHART.
 ![](https://user-images.githubusercontent.com/46925020/54086483-dd047b00-436f-11e9-927f-5d7a900292c7.png)
+
+
+### Locomotory Unit
+
+![Screenshot (38)](https://user-images.githubusercontent.com/46929134/54409983-83a1a080-470f-11e9-9288-c4939a7017c2.png)
+
