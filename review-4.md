@@ -78,4 +78,7 @@
 
 ![Screenshot (43)](https://user-images.githubusercontent.com/46929134/54485888-926e8b80-48a6-11e9-8f41-248338284239.png)
 
+### Storing Unit
+
+![Screenshot (44)](https://user-images.githubusercontent.com/46929134/54494572-da6ecc00-4901-11e9-8925-d39fdc3ba962.png)
 
