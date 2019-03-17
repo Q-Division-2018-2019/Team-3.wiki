@@ -12,7 +12,7 @@
 |7|Wheels|metal wheels|3 inch diameter|4||
 |8|Battery|-||1|-|
 |9|Microcontroller|Arduino mega|AT2560|1|-|
-
+|10|Relay| |2 Channel Relay|2| |
 ### LOCOMOTORY UNIT.
 
 |Sl.No|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
