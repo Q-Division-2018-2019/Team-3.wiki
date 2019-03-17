@@ -21,7 +21,8 @@
 |2|Wheels|Metal Wheels|3 inch diameter|4| |
 |3|DC Motor|-|12V, 60 rpm|2|-|
 |4|Covering Unit|Acrylic Sheet|5 inch length|1|Laser Cutting|
-
+|5|Microcontroller|Arduino mega|AT2560|1|-|
+|6|Relay| |2 Channel Relay|2| |
 ### POWER SUPPLY UNIT.
 
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
@@ -35,11 +36,15 @@
 |1|Storing Unit|Acrylic Sheet|(6 * 6 * 6)inch|1|Laser Cutting|
 |2|Gears|Acrylic Sheet|1st gear has a diameter of 5 inch and 2nd gear has a diameter of 3 inch|2|Laser Cutting|
 |3|DC Motor|-|12V,60 rpm|2|-|
+|4|Microcontroller|Arduino mega|AT2560|1|-|
+|5|Relay| |2 Channel Relay|2| |
 
 ### SOWING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
 |-----|---------|-------------------------------------------|----------|------------------|------------------------------|
 |1|Funnel with digging unit|Metal|2 inch diameter|2|Cutting and Blending|
+|2|Microcontroller|Arduino mega|AT2560|1|-|
+|3|Relay| |2 Channel Relay|2| |
 
 ## FLOW CHART.
 ## Circuit diagram
