@@ -13,6 +13,10 @@
 |8|Battery|-||1|-|
 |9|Microcontroller|Arduino mega|AT2560|1|-|
 |10|Relay| |2 Channel Relay|2| |
+|11|Screws| | | | |
+|12|Nuts|||||
+
+
 ### LOCOMOTORY UNIT.
 
 |Sl.No|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
@@ -23,12 +27,18 @@
 |4|Covering Unit|Acrylic Sheet|5 inch length|1|Laser Cutting|
 |5|Microcontroller|Arduino mega|AT2560|1|-|
 |6|Relay| |2 Channel Relay|2| |
+|7|Screws| | | | |
+|8|Nuts|||||
+
 ### POWER SUPPLY UNIT.
 
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
 |-----|---------|-------------------------------------------|----------|------------------|------------------------------|
 |1|Battery| ||1||
 |2|Switch| | |1| |
+|3|Screws| | | | |
+|4|Nuts|||||
+
 
 ### STORING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
@@ -38,6 +48,9 @@
 |3|DC Motor|-|12V,60 rpm|2|-|
 |4|Microcontroller|Arduino mega|AT2560|1|-|
 |5|Relay| |2 Channel Relay|2| |
+|6|Screws| | | | |
+|7|Nuts|||||
+
 
 ### SOWING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
@@ -45,6 +58,9 @@
 |1|Funnel with digging unit|Metal|2 inch diameter|2|Cutting and Blending|
 |2|Microcontroller|Arduino mega|AT2560|1|-|
 |3|Relay| |2 Channel Relay|2| |
+|4|Screws| | | | |
+|5|Nuts|||||
+
 
 ## FLOW CHART.
 ## Circuit diagram
