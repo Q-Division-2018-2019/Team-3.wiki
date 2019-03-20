@@ -26,11 +26,9 @@
 |2|Wheels|Metal Wheels|3 inch diameter|4| |
 |3|DC Motor|-|12V, 60 rpm|2|-|
 |4|Covering Unit|Acrylic Sheet|5 inch length|1|Laser Cutting|
-|5|Microcontroller|Arduino mega|AT2560|1|-|
-|6|Relay| |2 Channel Relay|2| |
-|7|Screws|Metal | | | |
-|8|Nuts|Metal||||
-|9|Breadboard| |1||
+|5|Screws|Metal | | | |
+|6|Nuts|Metal||||
+|7|Breadboard| |1||
 
 ### POWER SUPPLY UNIT.
 
@@ -41,6 +39,8 @@
 |3|Screws|Metal | | | |
 |4|Nuts|Metal||||
 |5|Breadboard| |1||
+|6|Microcontroller|Arduino mega|AT2560|1|-|
+|7|Relay| |2 Channel Relay|2| |
 
 ### STORING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
@@ -48,22 +48,18 @@
 |1|Storing Unit|Acrylic Sheet|(6 * 6 * 6)inch|1|Laser Cutting|
 |2|Gears|Acrylic Sheet|1st gear has a diameter of 5 inch and 2nd gear has a diameter of 3 inch|2|Laser Cutting|
 |3|DC Motor|-|12V,60 rpm|2|-|
-|4|Microcontroller|Arduino mega|AT2560|1|-|
-|5|Relay| |2 Channel Relay|2| |
-|6|Screws|Metal | | | |
-|7|Nuts|Metal||||
-|8|Breadboard| |1||
-|9|Stepper Motor||28BY748|1||
+|4|Screws|Metal | | | |
+|5|Nuts|Metal||||
+|6|Breadboard| |1||
+|7|Stepper Motor||28BY748|1||
 
 ### SOWING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
 |-----|---------|-------------------------------------------|----------|------------------|------------------------------|
 |1|Funnel with digging unit|Metal|2 inch diameter|2|Cutting and Blending|
-|2|Microcontroller|Arduino mega|AT2560|1|-|
-|3|Relay| |2 Channel Relay|2| |
-|4|Screws|Metal| | | |
-|5|Nuts|Metal||||
-|6|Breadboard| |1||
+|2|Screws|Metal| | | |
+|3|Nuts|Metal||||
+|4|Breadboard| |1||
 
 ## FLOW CHART.
 ## Circuit diagram
