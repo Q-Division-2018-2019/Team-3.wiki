@@ -15,7 +15,7 @@
 |10|Relay| |2 Channel Relay|2| |
 |11|Screws| | | | |
 |12|Nuts|||||
-
+|13|Breadboard| |1||
 
 ### LOCOMOTORY UNIT.
 
@@ -29,6 +29,7 @@
 |6|Relay| |2 Channel Relay|2| |
 |7|Screws| | | | |
 |8|Nuts|||||
+|9|Breadboard| |1||
 
 ### POWER SUPPLY UNIT.
 
@@ -38,7 +39,7 @@
 |2|Switch| | |1| |
 |3|Screws| | | | |
 |4|Nuts|||||
-
+|5|Breadboard| |1||
 
 ### STORING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
@@ -50,7 +51,7 @@
 |5|Relay| |2 Channel Relay|2| |
 |6|Screws| | | | |
 |7|Nuts|||||
-
+|8|Breadboard| |1||
 
 ### SOWING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
@@ -60,7 +61,7 @@
 |3|Relay| |2 Channel Relay|2| |
 |4|Screws| | | | |
 |5|Nuts|||||
-
+|6|Breadboard| |1||
 
 ## FLOW CHART.
 ## Circuit diagram
