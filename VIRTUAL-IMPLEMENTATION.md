@@ -28,7 +28,7 @@
 |4|Covering Unit|Acrylic Sheet|5 inch length|1|Laser Cutting|
 |5|Screws|Metal | | | |
 |6|Nuts|Metal||||
-|7|Breadboard| |1||
+
 
 ### POWER SUPPLY UNIT.
 
@@ -50,7 +50,6 @@
 |3|DC Motor|-|12V,60 rpm|2|-|
 |4|Screws|Metal | | | |
 |5|Nuts|Metal||||
-|6|Breadboard| |1||
 |7|Stepper Motor||28BY748|1||
 
 ### SOWING UNIT.
@@ -59,7 +58,6 @@
 |1|Funnel with digging unit|Metal|2 inch diameter|2|Cutting and Blending|
 |2|Screws|Metal| | | |
 |3|Nuts|Metal||||
-|4|Breadboard| |1||
 
 ## FLOW CHART.
 ## Circuit diagram
