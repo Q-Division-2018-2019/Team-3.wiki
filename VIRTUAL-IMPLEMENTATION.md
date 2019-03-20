@@ -13,8 +13,8 @@
 |8|Battery|-||1|-|
 |9|Microcontroller|Arduino mega|AT2560|1|-|
 |10|Relay| |2 Channel Relay|2| |
-|11|Screws| | | | |
-|12|Nuts|||||
+|11|Screws|Metal | | | |
+|12|Nuts|Metal||||
 |13|Breadboard| |1||
 
 ### LOCOMOTORY UNIT.
@@ -27,8 +27,8 @@
 |4|Covering Unit|Acrylic Sheet|5 inch length|1|Laser Cutting|
 |5|Microcontroller|Arduino mega|AT2560|1|-|
 |6|Relay| |2 Channel Relay|2| |
-|7|Screws| | | | |
-|8|Nuts|||||
+|7|Screws|Metal | | | |
+|8|Nuts|Metal||||
 |9|Breadboard| |1||
 
 ### POWER SUPPLY UNIT.
@@ -37,8 +37,8 @@
 |-----|---------|-------------------------------------------|----------|------------------|------------------------------|
 |1|Battery| ||1||
 |2|Switch| | |1| |
-|3|Screws| | | | |
-|4|Nuts|||||
+|3|Screws|Metal | | | |
+|4|Nuts|Metal||||
 |5|Breadboard| |1||
 
 ### STORING UNIT.
@@ -49,8 +49,8 @@
 |3|DC Motor|-|12V,60 rpm|2|-|
 |4|Microcontroller|Arduino mega|AT2560|1|-|
 |5|Relay| |2 Channel Relay|2| |
-|6|Screws| | | | |
-|7|Nuts|||||
+|6|Screws|Metal | | | |
+|7|Nuts|Metal||||
 |8|Breadboard| |1||
 
 ### SOWING UNIT.
@@ -59,8 +59,8 @@
 |1|Funnel with digging unit|Metal|2 inch diameter|2|Cutting and Blending|
 |2|Microcontroller|Arduino mega|AT2560|1|-|
 |3|Relay| |2 Channel Relay|2| |
-|4|Screws| | | | |
-|5|Nuts|||||
+|4|Screws|Metal| | | |
+|5|Nuts|Metal||||
 |6|Breadboard| |1||
 
 ## FLOW CHART.
