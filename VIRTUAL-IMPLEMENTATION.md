@@ -16,6 +16,7 @@
 |11|Screws|Metal | | | |
 |12|Nuts|Metal||||
 |13|Breadboard| |1||
+|14|Stepper Motor||28BY748|1||
 
 ### LOCOMOTORY UNIT.
 
@@ -52,6 +53,7 @@
 |6|Screws|Metal | | | |
 |7|Nuts|Metal||||
 |8|Breadboard| |1||
+|9|Stepper Motor||28BY748|1||
 
 ### SOWING UNIT.
 |SL.N0|Part Name|Materials with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
