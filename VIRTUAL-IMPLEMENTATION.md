@@ -62,6 +62,7 @@
 ## FLOW CHART.
 ## Circuit diagram
 ![PhotoEditor_20190312_225819487](https://user-images.githubusercontent.com/46925020/54224230-1c24fe80-451f-11e9-8102-1647061ad7ab.jpg)
+![stepper_circuit_expl](https://user-images.githubusercontent.com/46925020/54800805-d1775500-4c89-11e9-817b-11b560a444c4.png)
 
 ## FLOW CHART.
 ![](https://user-images.githubusercontent.com/46925020/54086483-dd047b00-436f-11e9-927f-5d7a900292c7.png)
