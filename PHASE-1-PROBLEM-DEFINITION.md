@@ -88,7 +88,7 @@
 |-----|-----------|
 |1|cost<=4000|
 |2|weight 4 kg|
-|3|Dimensions l b h=2 *2 * 2(ft)|
+|3|Dimensions l b h=30 *17 *25|
 |4|2-3 seeds per sowing|
 
 ### Problem definition version 1.2
