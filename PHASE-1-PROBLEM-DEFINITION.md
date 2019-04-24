@@ -88,12 +88,12 @@
 |-----|-----------|
 |1|cost<=4000|
 |2|weight 4 kg|
-|3|Dimensions l b h=30 *17 *25|
-|4|2-3 seeds per sowing|
+|3|Dimensions l b h=30 *17 *25 cm|
+|4|2 seeds per sowing|
 
 ### Problem definition version 1.2
 
-### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast sowing.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 4 -5 kg.It should have specific dimensions of 30 *17 *25 cm.It should sow 2-3 seeds per sowing.
+### Design a seed sowing bot which is easily portable.The functions should be carried out automatically during seed sowing.It should be fast sowing.The cost of the bot should be less than or equal to 4000,and weight of the bot should be in the range 4 -5 kg.It should have specific dimensions of 30 *17 *25 cm.It should sow 2 seeds per sowing.
 
 ### 1.3 Establish functions
 
@@ -107,7 +107,7 @@
 ### Problem definition version 1.3
 
 ### Design a seed sowing bot particularly groundnut sowing bot, which is easily portable.The groundnuts are sown in black soil.The functions should be carried out automatically during seed sowing.It should be fast sowing.It should have the capacity to store 0.2 to 0.5 kg of seeds.The machine should have the dimensions of 30 *17 *25 cm.
-### The bot should be able to leave the ridge row distances in the range 17 cm. The shape of the seed bowl must be in cuboid shape having atleast 2 to 3 holes. The time gap between sowing successive seeds must be 3 to 4 seconds.The bot should be useful in sowing atleast 2 types of seeds having different depth ranging from 0.5 inches. The cost of the bot should be less than or equal to Rs.4000/-,and weight of the bot should be approximately 4 kg.
+### The bot should be able to leave the ridge row distances in the range 17 cm. The shape of the seed bowl must be in cuboid shape having  2 holes. The time gap between sowing successive seeds must be 3 to 4 seconds.The bot should be useful in sowing atleast 2 types of seeds having different depth ranging from 0.5 inches. The cost of the bot should be less than or equal to Rs.4000/-,and weight of the bot should be approximately 4 kg.
 ### It should be able to sow the seed and cover them once done with sowing.The bot should be able to take turns.Watering is done after sowing by drip irrigation.
 
 
