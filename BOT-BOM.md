@@ -16,4 +16,4 @@
 |13|Clamps|1 inch|4|
 |14|Hinge|0.5 inch|2|
 |15|Aluminium Rod|12 mm thickness,9 cm length|2|
-|16|Foam Sheet|3mm thickness,10 *4 cm|
+|16|Foam Sheet|3mm thickness,10 *4 cm|4|
