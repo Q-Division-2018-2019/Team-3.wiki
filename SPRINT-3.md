@@ -2,7 +2,8 @@
 ## Fabrication Plan
 ### We have used alluminium angle and alluminium patti for covering of dispensed seed.An alluminim angle (17 cm)is taken and is folded through some angle so as to cover dispensed seeds,alluminium angle is attached to metallic base with the help of two alluminium patti which are folded by 90 degree through nuts and bolts.this completes covering unit.
    
-### Two alluminium rods(12 mm thickness,9 cm length) and two hinges and nuts and bolts.One hole of particular dimesion is drilled in both alluminium rods and are fixed to two hinges with the help of nuts and bolts,and then hinges are fixed to metallic base with the help of nuts and bolts.this completes Digging unit.
+### Two alluminium rods(12 mm thickness,9 cm length) and two hinges and nuts and bolts.One hole of particular dimesion is drilled in both alluminium rods and are fixed to two hinges with the help of nuts and bolts,and then hinges are fixed to metallic base with the help of nuts and bolts.This completes Digging unit.
+### Thus SPRINT 3 is completed.
 
 ## Interaction aspect details:
 
