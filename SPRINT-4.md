@@ -6,3 +6,7 @@
 
 ### Finally whole connection of the bot is made.We have used five DC motors,Four for locomotion and one for Sowing Unit,connections of these DC Motors is made by using Three 2 channel relay,an arduino,Bread board ,Bluetooth Module and Connecting wires.
 ### This completes SPRINT 4.
+
+## Interaction aspect details:
+## Program:
+## Built subsystem photo:
