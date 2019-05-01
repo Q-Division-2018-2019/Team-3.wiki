@@ -1,7 +1,7 @@
 # Functional Structure
  ![Screenshot (56)](https://user-images.githubusercontent.com/46929134/57006637-ed163980-6bff-11e9-891f-a18b8959502f.png) 
 ## Glass Box Representation
- ![Screenshot (56)](https://user-images.githubusercontent.com/46929134/57006637-ed163980-6bff-11e9-891f-a18b8959502f.png)
+ ![Screenshot (55)](https://user-images.githubusercontent.com/46929134/57006708-91987b80-6c00-11e9-9115-ebd89cf2d44c.png)
  ## Component hierarchy
   ![Screenshot (35)](https://user-images.githubusercontent.com/46929134/54380434-7229ab80-46b1-11e9-88a4-b46f371fccce.png)
 
