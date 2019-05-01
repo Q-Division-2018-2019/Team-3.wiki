@@ -29,6 +29,8 @@
 
 ## Draw The Functional Tree
   ## GLASS BOX DIAGRAM
+![Screenshot (55)](https://user-images.githubusercontent.com/46929134/57006708-91987b80-6c00-11e9-9115-ebd89cf2d44c.png)
+
  
 
 ### Task 2.4:Complete the morphological chart by exploring the othe alternative means of acheiving the functions.
