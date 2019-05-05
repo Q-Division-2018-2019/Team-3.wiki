@@ -114,7 +114,6 @@ digitalWrite(22,LOW);
 digitalWrite(24,LOW);
 -----------------
 }
-
 --------------------
 else if(data=='2')
 -------------------
@@ -140,9 +139,7 @@ else if(data=='6')
 ---------------------
 {//stop
 --------------
-  //turn right
-------------------
-  digitalWrite(lm1,LOW);
+   digitalWrite(lm1,LOW);
 ----------------------
   digitalWrite(lm2,LOW);
 -------------------------
@@ -150,42 +147,61 @@ else if(data=='6')
 --------------------------
   digitalWrite(rm2,LOW);
 -------------------------
-
+digitalWrite(in1,LOW);
+----------------------
+digitalWrite(in2,LOW);
+----------------------
 digitalWrite(22,LOW);
 ----------------------
 digitalWrite(24,LOW);
 -------------------------
-
-
- 
-
----------------
- if(data==4)
----------------------
-{//move forward
-------------------
-  digitalWrite(lm1,HIGH);
-------------------------
-  digitalWrite(lm2,LOW);
------------------------
-  digitalWrite(rm1,HIGH);
-------------------------
-  digitalWrite(lm2,LOW);
-------------------------
 }
+---------------
+ if(data=='5')
+---------------------
+{//move backward
 --------------------
-else if(data==5)
+digitalWrite(lm1,HIGH);
+----------------------
+  digitalWrite(lm2,LOW);
+-------------------------
+  digitalWrite(rm1,HIGH);
+--------------------------
+  digitalWrite(rm2,LOW);
+-------------------------
+digitalWrite(in1,LOW);
+----------------------
+digitalWrite(in2,LOW);
+-------------------------
+digitalWrite(22,LOW);
+----------------------
+digitalWrite(24,LOW);
+-------------------------
+}
+
+--------------------
+else if(data=='4')
 -------------------
- {//backward movement
+ {//forward movement
 ---------------------------
   digitalWrite(lm1,LOW);
---------------------------
+----------------------
   digitalWrite(lm2,HIGH);
-----------------------------
-  digitalWrite(rm1,LOW);
 -------------------------
-  digitalWrite(lm2,HIGH);
+  digitalWrite(rm1,LOW);
+--------------------------
+  digitalWrite(rm2,HIGH);
+-------------------------
+digitalWrite(in1,LOW);
+----------------------
+digitalWrite(in2,LOW);
 ----------------------------
+digitalWrite(22,LOW);
+----------------------
+digitalWrite(24,LOW);
+-------------------------
+}
+-----------------------
   }
 -------------------------
  }
