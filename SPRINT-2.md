@@ -8,7 +8,7 @@
 ### Thus SPRINT 2 is completed.
 
 ## Interaction aspect details:
-### There is a spatial interaction between storing and dispensing unit with all other subsystems.Energy interaction exists between storing and dispensing unit and also with locomotory unit.
+### There is a spatial interaction between storing and dispensing unit with all other subsystems.Energy interaction exists between storing and dispensing unit and also with locomotory and sowing unit.
 
 ## Program:
 ## Built subsystem photo:
