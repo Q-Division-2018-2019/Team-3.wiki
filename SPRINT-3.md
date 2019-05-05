@@ -10,4 +10,7 @@
 
 ## Built subsystem photo:
 ### Digging Unit
+
+![IMG-20190505-WA0051](https://user-images.githubusercontent.com/46929134/57197204-0ca3be00-6f82-11e9-8895-e519b8bd06b7.jpg)
+
 ### Covering Unit
