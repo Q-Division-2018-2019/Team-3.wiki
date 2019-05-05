@@ -14,3 +14,6 @@
 ## Built subsystem photo:
 ![storing](https://user-images.githubusercontent.com/46929134/57187461-ca8c6500-6f0c-11e9-9656-16d599627134.jpg)
 
+![IMG-20190505-WA0046](https://user-images.githubusercontent.com/46929134/57196813-39ee6d00-6f7e-11e9-9dba-06600b7f1d0e.jpg)
+
+
