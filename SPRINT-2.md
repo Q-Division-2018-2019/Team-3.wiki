@@ -8,5 +8,6 @@
 ### Thus SPRINT 2 is comleted.
 
 ## Interaction aspect details:
+
 ## Program:
 ## Built subsystem photo:
