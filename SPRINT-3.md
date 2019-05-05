@@ -9,3 +9,5 @@
 ### There is a spatial interaction between digging,covering and locomotory unit.
 
 ## Built subsystem photo:
+### Digging Unit
+### Covering Unit
