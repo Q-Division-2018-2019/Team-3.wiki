@@ -1,5 +1,5 @@
 ---------------------------------
-### int lm1=10,lm2=15,rm1=20,rm2=25,in1=3,in2=4;
+### int lm1=44,lm2=42,rm1=12,rm2=11,in1=52,in2=50;
 ------------------------------
 char data;
 ----------------------
@@ -27,25 +27,19 @@ void loop()
 ----------------- 
 {
  ------------------------ 
-  if(Serial.available()>0)
+  if(Serial.available())
 ----------------------------
 {
 -----------------
   data=Serial.read();
 ----------------
-}
-------------------------
-else
----------------------------
-{
-----------------------------
-  Serial.print("no connections available");
---------------------------
+Serial.print(data);
+--------------------
 }
 --------------------
-if(data==0)
+if(data=='1')
 --------------------
-{//move forward with sowing
+{//move backward with sowing
 ---------------------------
   digitalWrite(lm1,HIGH);
 ---------------------------
@@ -61,66 +55,104 @@ if(data==0)
 --------------------------
 }
 ---------------------------
-else if(data==1)
+else if(data=='0')
 --------------------------
-{//backward movement with sowing
+{//forward movement with sowing
 --------------------------
-  digitalWrite(lm1,LOW);
+  digitalWrite(in1,HIGH);
 --------------------------
-  digitalWrite(lm2,HIGH);
+  digitalWrite(in2,LOW);
 ------------------------
-  digitalWrite(rm1,LOW);
+  digitalWrite(22,HIGH);
 -----------------------
-  digitalWrite(lm2,HIGH);
+  digitalWrite(24,LOW);
 ---------------------------
   digitalWrite(in1,HIGH);
 -------------------------
   digitalWrite(in2,LOW);
 -----------------------
-  }
------------------------
-  else if(data==2)
----------------------
-{//turn left
---------------------------
-  digitalWrite(lm1,LOW);
+while(data=='0')
+-------------------
+{
+----------------------
+ digitalWrite(lm1,LOW);
+------------------
+digitalWrite(lm2,HIGH);
 ------------------------
-  digitalWrite(lm2,LOW);
-----------------------------
-  digitalWrite(rm1,HIGH);
-------------------------
-  digitalWrite(lm2,LOW);
+digitalWrite(rm1,LOW);
+----------------------
+digitalWrite(rm2,HIGH);
+--------------------
+delay(1000);
+----------------
+if(Serial.available())
+--------------------
+data=Serial.read();
 -----------------------
 }
+---------------------------
+  }
+-----------------------
+  else if(data=='3')
+---------------------
+{//turn right
+--------------------------
+  digitalWrite(rm1,LOW);
+------------------------
+  digitalWrite(rm2,LOW);
+----------------------------
+  digitalWrite(lm1,LOW);
+------------------------
+  digitalWrite(lm2,HIGH);
+-----------------------
+digitalWrite(in1,LOW);
+----------------------
+digitalWrite(in2,LOW);
+---------------------
+digitalWrite(22,LOW);
+------------------------
+digitalWrite(24,LOW);
+-----------------
+}
+
 --------------------
-else if(data==3)
+else if(data=='2')
 -------------------
 {
 --------------
   //turn right
 ------------------
-  digitalWrite(lm1,HIGH);
-----------------------
-  digitalWrite(lm2,LOW);
--------------------------
   digitalWrite(rm1,LOW);
+----------------------
+  digitalWrite(rm2,HIGH);
+-------------------------
+  digitalWrite(lm1,LOW);
 --------------------------
   digitalWrite(lm2,LOW);
+-------------------------
+digitalWrite(22,LOW);
+----------------------
+digitalWrite(24,LOW);
 -------------------------
 }
 ----------------------
-else if(data==6)
+else if(data=='6')
 ---------------------
 {//stop
----------------------
+
+------------------
   digitalWrite(lm1,LOW);
------------------------
-  digitalWrite(lm2,LOW);
---------------------------
-  digitalWrite(rm1,LOW);
------------------------
-  digitalWrite(lm2,LOW);
 ----------------------
+  digitalWrite(lm2,LOW);
+-------------------------
+  digitalWrite(rm1,LOW);
+--------------------------
+  digitalWrite(lm2,LOW);
+-------------------------
+digitalWrite(22,LOW);
+----------------------
+digitalWrite(24,LOW);
+-------------------------
 }  
 ----------------
  if(data==4)
