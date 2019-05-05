@@ -6,5 +6,6 @@
 ### Thus SPRINT 3 is completed.
 
 ## Interaction aspect details:
+### There is a spatial interaction between digging,covering and locomotory unit.
 
 ## Built subsystem photo:
