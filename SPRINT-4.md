@@ -8,5 +8,6 @@
 ### This completes SPRINT 4.
 
 ## Interaction aspect details:
+### There is a spatial interaction between sowing,storing,dispensing and locomotory unit.
 ## Program:
 ## Built subsystem photo:
