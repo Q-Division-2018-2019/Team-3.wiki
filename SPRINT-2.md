@@ -8,6 +8,8 @@
 ### Thus SPRINT 2 is completed.
 
 ## Interaction aspect details:
+
+
 ### There is a spatial interaction between storing and dispensing unit with all other subsystems.Energy interaction exists between storing and dispensing unit and also with locomotory and sowing unit.
 
 ## Program:
@@ -116,5 +118,6 @@ data=Serial.read();
 ![storing](https://user-images.githubusercontent.com/46929134/57187461-ca8c6500-6f0c-11e9-9656-16d599627134.jpg)
 
 ![IMG-20190505-WA0046](https://user-images.githubusercontent.com/46929134/57196813-39ee6d00-6f7e-11e9-9dba-06600b7f1d0e.jpg)
-
+## Testing phase
+We tested the holes coinciding or not and the gears working.
 
