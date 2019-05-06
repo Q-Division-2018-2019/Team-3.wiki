@@ -111,8 +111,11 @@ else
 ## Built subsystem photo:
 ![WhatsApp Image 2019-05-01 at 11 53 45 AM](https://user-images.githubusercontent.com/46929134/57017015-d50fdb80-6c3a-11e9-9853-32915f8ed57e.jpeg)
 
-## Testing phase
-We tested the individual working of dc motors attached to the chassy.
+## Testing phase:
+### We tested the individual working of dc motors attached to the chassy.
+ ### we have first checked all DC motors whether they are working or not .then we connected 2 channel relay to four DC motors,and connected with arduino and made it run,it worked successfully.
+### Thus we completed with sprint 1.
+   
    
   
  
