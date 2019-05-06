@@ -227,3 +227,5 @@ digitalWrite(24,LOW);
 ### Connections
 
 ![IMG-20190505-WA0047](https://user-images.githubusercontent.com/46929134/57197419-b84e0d80-6f84-11e9-856a-6119566d31a4.jpg)
+## Testing phase
+We tested the assembly working with the input program.
